@@ -34,7 +34,7 @@ Open http://localhost (the compose maps port 80 to the app's 3838). The Docker H
 
 Some links below are referral links — using them supports this project at no extra cost to you.
 
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a VPS to run the app with Docker Compose. The app has no login, so keep it behind a VPN or a firewall.
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a VPS to run the app with Docker Compose. The app has no login, so keep it behind a VPN or a firewall and never open its port to the internet.
 
 See every offer and more ways to support GeiserX at [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 
